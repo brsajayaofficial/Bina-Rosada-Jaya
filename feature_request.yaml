@@ -1,0 +1,17 @@
+name: Feature Request - BRJ Academy
+description: Usulkan peningkatan fitur untuk BRJ Soccer Academy.
+title: "[FEAT-BRJ] "
+labels: ["enhancement", "brj-academy"]
+body:
+  - type: textarea
+    id: kebutuhan
+    attributes:
+      label: Fitur yang Diinginkan
+      placeholder: Jelaskan fitur baru atau perbaikan alur kerja.
+    validations:
+      required: true
+  - type: textarea
+    id: manfaat
+    attributes:
+      label: Dampak bagi Admin / Orang Tua
+      placeholder: Contoh: mempercepat rekap SPP atau cetak ID Card.

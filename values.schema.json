@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["academy", "service"],
+  "properties": {
+    "replicaCount": { "type": "integer", "minimum": 1 },
+    "academy": {
+      "type": "object",
+      "required": ["name", "adminWhatsApp"],
+      "properties": {
+        "name": { "type": "string" },
+        "adminWhatsApp": { "type": "string", "pattern": "^[0-9]{10,15}$" }
+      }
+    },
+    "service": {
+      "type": "object",
+      "required": ["port"],
+      "properties": {
+        "type": { "type": "string" },
+        "port": { "type": "integer", "minimum": 1, "maximum": 65535 }
+      }
+    }
+  }
+}

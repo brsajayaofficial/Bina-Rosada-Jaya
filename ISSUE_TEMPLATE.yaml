@@ -1,0 +1,24 @@
+name: Bug Report - BRJ Academy
+description: Laporkan error pada index.html, Code.gs, SPP, absensi, atau ID Card.
+title: "[BUG-BRJ] "
+labels: ["bug", "brj-academy"]
+body:
+  - type: input
+    id: modul
+    attributes:
+      label: Modul / Halaman
+      placeholder: Contoh: Iuran SPP, Rekap Absensi, ID Card, Login Admin
+    validations:
+      required: true
+  - type: textarea
+    id: langkah
+    attributes:
+      label: Langkah Reproduksi
+      placeholder: Jelaskan urutan klik sebelum error muncul.
+    validations:
+      required: true
+  - type: textarea
+    id: error_log
+    attributes:
+      label: Pesan Error / Console
+      placeholder: Tempel pesan error dari browser atau Apps Script Execution Log.
